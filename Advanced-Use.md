@@ -1,0 +1,2 @@
+You can edit the basic settings via the constants-editor if you want to edit advanced-settings you can do that in the first step also in the constent-editor! 
+You can put the code & the settings in an external folder and edit the paths in your constants
