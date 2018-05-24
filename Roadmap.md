@@ -1,5 +1,7 @@
-## Version 1.3
-* No Features yet!
+## Version 2.0.0
+* CodeCleanUp
+* Switch position of styles & scripts
+* Typo3-7.6.0+ Support
 
 ## Version 1.2 (DONE)
 * [Add]**(DONE)** -> Layouts of cookieConsent    
