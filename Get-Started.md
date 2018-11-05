@@ -1,17 +1,15 @@
-### Download
-#### Typo3 (recomended)
-1. Go to zour Extension-Manager
-2. Go to Download-Extensions
-3. Update your Extension-Manager if needed
-4. Search for `cookiebanner`
-5. Download the newest Version
-6. Go to your Template and include the cookiebanner template
-7. Go to Constants-Editor and edit the constants of cookiebanner
+## Installation
 
-#### Manual Install
-1. Download the extension via GitHub or [Typo3-Ter](https://extensions.typo3.org/extension/cookiebanner/)
-2. Go to your FTP and navigate to `/typo3conf/ext/` and upload the cookiebanner folder there
-3. Go to your Backend -> Extensions
-4. Activate the cookiebanner extension
-5. Go to your Template and include the cookiebanner template
-6. Go to Constants-Editor and edit the constants of cookiebanner 
+### Installation as extension from TYPO3 Extension Repository (TER) (recomened)
+Download and install the extension with the extension manager module.
+
+### Manual Installation (FTP required)
+
+- Download extension via GitHub or [TYPO3-Ter](https://extensions.typo3.org/extension/cookiebanner/)
+- Go to your FTP and navigate to `/typo3conf/ext/` and upload the cookiebanner folder there
+
+## Minimal Setup
+
+1. Activate Extension in Extensionmanager
+2. Include the static TypoScript of the extension 
+3. Edit Preferencec in the Constants-Editor
